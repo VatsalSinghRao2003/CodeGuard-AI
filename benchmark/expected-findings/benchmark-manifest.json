@@ -1,0 +1,211 @@
+{
+  "manifestVersion": "1.0",
+  "description": "Ground-truth expected findings for CodeGuard AI static analysis benchmark fixtures.",
+  "fixtures": [
+    {
+      "file": "benchmark/buggy-java/InsecureUserController.java",
+      "language": "java",
+      "expectedFindings": [
+        {
+          "id": "BENCH-JAVA-001",
+          "category": "SECURITY",
+          "severity": "HIGH",
+          "title": "Hardcoded API key or password",
+          "lineRange": [23, 25],
+          "cweCategory": "CWE-798"
+        },
+        {
+          "id": "BENCH-JAVA-002",
+          "category": "ARCHITECTURE",
+          "severity": "LOW",
+          "title": "Field injection used instead of constructor injection",
+          "lineRange": [27, 29]
+        },
+        {
+          "id": "BENCH-JAVA-003",
+          "category": "ARCHITECTURE",
+          "severity": "MEDIUM",
+          "title": "Controller calls repository directly without service layer",
+          "lineRange": [31, 61]
+        },
+        {
+          "id": "BENCH-JAVA-004",
+          "category": "SECURITY",
+          "severity": "MEDIUM",
+          "title": "Missing @Valid request body validation",
+          "lineRange": [32, 55]
+        },
+        {
+          "id": "BENCH-JAVA-005",
+          "category": "RELIABILITY",
+          "severity": "MEDIUM",
+          "title": "Potential NullPointerException before null check",
+          "lineRange": [35, 37]
+        },
+        {
+          "id": "BENCH-JAVA-006",
+          "category": "MAINTAINABILITY",
+          "severity": "LOW",
+          "title": "System.out.println used instead of structured logger",
+          "lineRange": [36, 58]
+        },
+        {
+          "id": "BENCH-JAVA-007",
+          "category": "SECURITY",
+          "severity": "CRITICAL",
+          "title": "SQL query built via string concatenation",
+          "lineRange": [39, 43],
+          "cweCategory": "CWE-89"
+        },
+        {
+          "id": "BENCH-JAVA-008",
+          "category": "RELIABILITY",
+          "severity": "MEDIUM",
+          "title": "Empty catch block swallows exception",
+          "lineRange": [46, 48]
+        },
+        {
+          "id": "BENCH-JAVA-009",
+          "category": "SECURITY",
+          "severity": "HIGH",
+          "title": "Weak cryptographic hash (MD5)",
+          "lineRange": [64, 66],
+          "cweCategory": "CWE-328"
+        }
+      ]
+    },
+    {
+      "file": "benchmark/buggy-java/OrderProcessorService.java",
+      "language": "java",
+      "expectedFindings": [
+        {
+          "id": "BENCH-JAVA-101",
+          "category": "BUG",
+          "severity": "MEDIUM",
+          "title": "equals overridden without hashCode",
+          "lineRange": [18, 34]
+        },
+        {
+          "id": "BENCH-JAVA-102",
+          "category": "RELIABILITY",
+          "severity": "HIGH",
+          "title": "Unclosed BufferedReader resource leak",
+          "lineRange": [37, 40]
+        },
+        {
+          "id": "BENCH-JAVA-103",
+          "category": "PERFORMANCE",
+          "severity": "HIGH",
+          "title": "Thread.sleep invoked inside synchronized block",
+          "lineRange": [43, 52]
+        },
+        {
+          "id": "BENCH-JAVA-104",
+          "category": "MAINTAINABILITY",
+          "severity": "MEDIUM",
+          "title": "High cyclomatic complexity method",
+          "lineRange": [55, 108]
+        }
+      ]
+    },
+    {
+      "file": "benchmark/buggy-python/app_service.py",
+      "language": "python",
+      "expectedFindings": [
+        {
+          "id": "BENCH-PY-001",
+          "category": "SECURITY",
+          "severity": "HIGH",
+          "title": "Hardcoded API token",
+          "lineRange": [11, 12],
+          "cweCategory": "CWE-798"
+        },
+        {
+          "id": "BENCH-PY-002",
+          "category": "SECURITY",
+          "severity": "CRITICAL",
+          "title": "Unsafe eval execution",
+          "lineRange": [15, 17],
+          "cweCategory": "CWE-95"
+        },
+        {
+          "id": "BENCH-PY-003",
+          "category": "SECURITY",
+          "severity": "CRITICAL",
+          "title": "Subprocess call with shell=True",
+          "lineRange": [20, 28],
+          "cweCategory": "CWE-78"
+        },
+        {
+          "id": "BENCH-PY-004",
+          "category": "SECURITY",
+          "severity": "HIGH",
+          "title": "Unsafe pickle deserialization",
+          "lineRange": [31, 33],
+          "cweCategory": "CWE-502"
+        },
+        {
+          "id": "BENCH-PY-005",
+          "category": "SECURITY",
+          "severity": "HIGH",
+          "title": "Unsafe yaml.load call",
+          "lineRange": [36, 38],
+          "cweCategory": "CWE-502"
+        },
+        {
+          "id": "BENCH-PY-006",
+          "category": "SECURITY",
+          "severity": "CRITICAL",
+          "title": "SQL query built via f-string formatting",
+          "lineRange": [41, 47],
+          "cweCategory": "CWE-89"
+        }
+      ]
+    },
+    {
+      "file": "benchmark/buggy-javascript/client.ts",
+      "language": "typescript",
+      "expectedFindings": [
+        {
+          "id": "BENCH-TS-001",
+          "category": "SECURITY",
+          "severity": "HIGH",
+          "title": "Hardcoded service secret",
+          "lineRange": [6, 7],
+          "cweCategory": "CWE-798"
+        },
+        {
+          "id": "BENCH-TS-002",
+          "category": "SECURITY",
+          "severity": "HIGH",
+          "title": "Direct innerHTML assignment",
+          "lineRange": [9, 12],
+          "cweCategory": "CWE-79"
+        },
+        {
+          "id": "BENCH-TS-003",
+          "category": "SECURITY",
+          "severity": "HIGH",
+          "title": "dangerouslySetInnerHTML usage",
+          "lineRange": [14, 21],
+          "cweCategory": "CWE-79"
+        },
+        {
+          "id": "BENCH-TS-004",
+          "category": "SECURITY",
+          "severity": "CRITICAL",
+          "title": "Unsafe eval execution",
+          "lineRange": [23, 26],
+          "cweCategory": "CWE-95"
+        },
+        {
+          "id": "BENCH-TS-005",
+          "category": "RELIABILITY",
+          "severity": "MEDIUM",
+          "title": "Empty catch block hides failure",
+          "lineRange": [36, 38]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+target/
+dist/
+build/
+.mvn/wrapper/maven-wrapper.jar
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.jks
+*.p12
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Logs & temp
+*.log
+logs/
+tmp/
+uploads/
+data/
+coverage/
+test-results/
+playwright-report/
+
+# Compiled / generated
+*.class
+*.jar
+*.war
+*.tar.gz
